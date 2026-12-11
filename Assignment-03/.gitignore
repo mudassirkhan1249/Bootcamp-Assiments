@@ -1,20 +1,16 @@
-# Compiler files
-cache/
+# Foundry build files
 out/
+cache/
+broadcast/
 
-# Commonly ignored directories
-.logs/
-.ignore/
-
-# Ignores development broadcast logs
-!/broadcast
-/broadcast/*/31337/
-/broadcast/**/dry-run/
-
-# Docs
-docs/
-
-# Dotenv file
+# Environment and secrets
 .env
 .env.*
 !.env.example
+
+# Local wallet files
+keystore/
+*.keystore
+
+# IDE
+.vscode/
