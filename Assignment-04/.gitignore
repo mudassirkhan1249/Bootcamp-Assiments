@@ -1,0 +1,20 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Wallet files
+keystore/
+*.keystore
+
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
